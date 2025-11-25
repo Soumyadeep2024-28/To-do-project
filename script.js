@@ -65,8 +65,8 @@ const updateTasksList = ()=>{
           <p class="strike">${task.text}</p>
           </div>
           <div class="icons">
-          <img src="./Image1/edit.webp"  onClick="editTask(${index})"/>
-          <img src="./Image1/delete.webp"  onClick="deleteTask(${index})"/>
+          <img src="/Image1/edit.webp"  onClick="editTask(${index})"/>
+          <img src="/Image1/delete.webp"  onClick="deleteTask(${index})"/>
           </div>
           </div>
         `;
